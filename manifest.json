@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "robert.ship-sounds",
+  "name": "Ship Sounds",
+  "version": "1.4.3",
+  "author": "robert",
+  "description": "Plays original spaceship background sounds and your own audio files, with a turning wireframe ship",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Ship Sounds",
+    "description": "Turn spaceship background sounds on and off",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

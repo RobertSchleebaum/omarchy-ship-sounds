@@ -1,0 +1,69 @@
+# Ship Sounds
+
+Spaceship background sounds for the [Omarchy](https://omarchy.org) bar. Click the rocket, pick a ship, and its engine room hums along while you work. A detailed line drawing of the ship turns above the buttons.
+
+<img src="pictures/popup.png" width="300" alt="The popup: a turning ship, five ship buttons, volume and binaural beat">
+
+## The ships
+
+| | |
+|---|---|
+| <img src="pictures/freighter.png" alt="Ore freighter"><br>**Ore freighter**: deep, even rumble, soft vents | <img src="pictures/cruiser.png" alt="Star cruiser"><br>**Star cruiser**: warm engine, quiet bridge, console notes |
+| <img src="pictures/runner.png" alt="Long-range runner"><br>**Long-range runner**: smooth drive, soft shimmer, slow swells | <img src="pictures/surveyor.png" alt="Survey ship"><br>**Survey ship**: near-silent cabin, steady air, faint hum |
+| <img src="pictures/hive.png" alt="Hive ship"><br>**Hive ship**: cold drone, slow pulse, ticking relays | <img src="pictures/probe.png" alt="Probe"><br>**Probe**: shown while one of your own sounds plays |
+
+All sounds, names and hulls are original. The sounds are computed by `tools/make_ships.py`; nothing is taken from a film, series or game.
+
+## Features
+
+- Five seamless one-minute loops, with fades when you start, stop or switch
+- Your own audio files as extra ships
+- Optional binaural beat (3, 6, 10 or 16 Hz) with its own strength, for headphones
+- Follows your Omarchy theme and language
+- 27 languages: Arabic, Chinese (simplified), Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Persian, Polish, Portuguese (Brazil), Romanian, Russian, Spanish (Mexico), Swedish, Turkish, Ukrainian, Vietnamese. No native speakers have checked them yet, so corrections are welcome.
+
+## Install
+
+Developed on Omarchy shell 4.6.3. Needs `mpv`; your own sounds also need `ffmpeg` and `python3`.
+
+```bash
+omarchy plugin add https://github.com/RobertSchleebaum/omarchy-ship-sounds.git --enable
+```
+
+If the rocket doesn't appear, put it on the bar:
+
+```bash
+omarchy bar put robert.ship-sounds --section right
+```
+
+After an update, run `omarchy restart shell` to load the new code.
+
+## Your own sounds
+
+Put audio files in `~/.local/share/raumschiff` and they appear in the popup. Files from 2 seconds to 30 minutes long get their end blended into their start, so they loop without a click.
+
+## Commands
+
+For key bindings and scripts:
+
+```bash
+omarchy-shell ship-sounds toggle
+omarchy-shell ship-sounds play hive      # freighter, cruiser, runner, surveyor, hive
+omarchy-shell ship-sounds volume 40      # percent
+omarchy-shell ship-sounds beat 6         # 3, 6, 10, 16, or 0 for off
+omarchy-shell ship-sounds strength 60    # strength of the beat, percent
+omarchy-shell ship-sounds stop
+omarchy-shell ship-sounds status
+```
+
+## Making the sounds again
+
+`tools/make_ships.py` needs `numpy` and writes the loops as WAV files. The plugin plays FLAC, so convert them before putting them in `sounds/`:
+
+```bash
+python3 tools/make_ships.py OUTPUT_DIR
+```
+
+## Licence
+
+[MIT](LICENSE), for the code, sounds and pictures alike.
