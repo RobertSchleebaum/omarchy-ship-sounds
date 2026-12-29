@@ -24,7 +24,11 @@ All sounds, names and hulls are original. The sounds are computed by `tools/make
 
 ## Install
 
-Developed on Omarchy shell 4.6.3. Needs `mpv`; your own sounds also need `ffmpeg` and `python3`.
+Developed on Omarchy shell 4.6.3. It needs these programs:
+
+- `mpv` plays the sounds
+- `setpriv` (part of `util-linux`) makes sure mpv ends together with the shell
+- `ffmpeg` and `python3` prepare your own sounds, and are not needed for the ships
 
 ```bash
 omarchy plugin add https://github.com/RobertSchleebaum/omarchy-ship-sounds.git --enable
@@ -37,6 +41,16 @@ omarchy bar put robert.ship-sounds --section right
 ```
 
 After an update, run `omarchy restart shell` to load the new code.
+
+## Remove
+
+```bash
+omarchy plugin remove robert.ship-sounds
+```
+
+The plugin keeps two things of its own outside its folder, which you can delete afterwards: `~/.local/state/robert.ship-sounds.json` (chosen ship and volume) and `~/.cache/robert.ship-sounds` (prepared copies of your own sounds). Your files in `~/.local/share/raumschiff` are never changed.
+
+The plugin makes no network connections. The GitHub button on the About page opens your browser.
 
 ## Your own sounds
 
