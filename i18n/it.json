@@ -20,5 +20,11 @@
   "beat.title": "Battito binaurale",
   "beat.off": "No",
   "beat.hint": "Solo in cuffia: ogni orecchio riceve un tono leggermente diverso.",
-  "beat.strength": "Intensità del battito"
+  "beat.strength": "Intensità del battito",
+  "own.open": "Apri cartella",
+  "about.title": "Informazioni",
+  "back": "Indietro",
+  "about.version": "Versione %1",
+  "about.text": "Suoni e astronavi originali. Ogni suono è calcolato e ogni nave disegnata per questo plugin; nulla proviene da un film o da una serie.",
+  "about.licence": "Licenza MIT: libero di usare, modificare e condividere. Si prega di citare la fonte."
 }

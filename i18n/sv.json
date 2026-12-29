@@ -20,5 +20,11 @@
   "beat.title": "Binaural puls",
   "beat.off": "Av",
   "beat.hint": "Endast med hörlurar: varje öra får en lite olika ton.",
-  "beat.strength": "Pulsens styrka"
+  "beat.strength": "Pulsens styrka",
+  "own.open": "Öppna mapp",
+  "about.title": "Om",
+  "back": "Tillbaka",
+  "about.version": "Version %1",
+  "about.text": "Egna rymdskeppsljud och skepp. Varje ljud är beräknat och varje skepp ritat för detta tillägg; inget kommer från en film eller serie.",
+  "about.licence": "MIT-licens: fritt att använda, ändra och dela. Ange gärna källan."
 }

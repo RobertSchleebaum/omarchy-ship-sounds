@@ -20,5 +20,11 @@
   "beat.title": "Binaural puls",
   "beat.off": "Av",
   "beat.hint": "Bare med hodetelefoner: hvert øre får en litt ulik tone.",
-  "beat.strength": "Pulsens styrke"
+  "beat.strength": "Pulsens styrke",
+  "own.open": "Åpne mappe",
+  "about.title": "Om",
+  "back": "Tilbake",
+  "about.version": "Versjon %1",
+  "about.text": "Originale romskipslyder og skip. Hver lyd er beregnet og hvert skip tegnet for dette tillegget; ingenting kommer fra en film eller serie.",
+  "about.licence": "MIT-lisens: fri til å bruke, endre og dele. Oppgi gjerne kilden."
 }

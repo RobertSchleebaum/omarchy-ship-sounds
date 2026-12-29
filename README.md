@@ -2,7 +2,7 @@
 
 Spaceship background sounds for the [Omarchy](https://omarchy.org) bar. Click the rocket, pick a ship, and its engine room hums along while you work. A detailed line drawing of the ship turns above the buttons.
 
-<img src="pictures/popup.png" width="300" alt="The popup: a turning ship, five ship buttons, volume and binaural beat">
+<img src="pictures/popup.png" width="300" alt="The popup: a turning ship, five ship buttons, volume and binaural beat"> <img src="pictures/about.png" width="300" alt="The About page">
 
 ## The ships
 
@@ -40,7 +40,7 @@ After an update, run `omarchy restart shell` to load the new code.
 
 ## Your own sounds
 
-Put audio files in `~/.local/share/raumschiff` and they appear in the popup. Files from 2 seconds to 30 minutes long get their end blended into their start, so they loop without a click.
+Click **Open folder** in the popup and put audio files there (mp3, flac, ogg, opus, wav, m4a or aac). They appear as buttons the next time you open the popup. The folder is `~/.local/share/raumschiff`. Files from 2 seconds to 30 minutes long get their end blended into their start, so they loop without a click.
 
 ## Commands
 

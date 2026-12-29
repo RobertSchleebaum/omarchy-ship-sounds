@@ -20,5 +20,11 @@
   "beat.title": "Binaurális lüktetés",
   "beat.off": "Ki",
   "beat.hint": "Csak fejhallgatóval: a két fül kissé eltérő hangot kap.",
-  "beat.strength": "Lüktetés ereje"
+  "beat.strength": "Lüktetés ereje",
+  "own.open": "Mappa megnyitása",
+  "about.title": "Névjegy",
+  "back": "Vissza",
+  "about.version": "Verzió: %1",
+  "about.text": "Eredeti űrhajóhangok és hajók. Minden hang számított, és minden hajó ehhez a bővítményhez készült; semmi sem származik filmből vagy sorozatból.",
+  "about.licence": "MIT-licenc: szabadon használható, módosítható és megosztható. Kérjük, nevezd meg a forrást."
 }

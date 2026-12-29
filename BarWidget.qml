@@ -1,4 +1,5 @@
 import QtQuick
+import Quickshell.Io
 import qs.Commons
 import qs.Commons as Commons
 import qs.Ui
@@ -21,7 +22,8 @@ BarWidget {
   readonly property var clips: service ? service.clips : []
   readonly property bool ownFile: ship.indexOf("file:") === 0
   property bool popupOpen: false
-  onPopupOpenChanged: if (popupOpen && service) service.scan()
+  property bool aboutOpen: false
+  onPopupOpenChanged: if (popupOpen) { aboutOpen = false; if (service) service.scan() }
   function shipLabel(name) { return name.indexOf("file:") === 0 ? Label.clean(name.slice(5)) : strings.t("ship." + name) }
   function press(name) {
     if (!service) return
@@ -29,6 +31,23 @@ BarWidget {
     else service.play(name)
   }
   function close() { popupOpen = false }
+  // The folder is made first, so the button works before anything is in it.
+  function openFolder() {
+    if (!service) return
+    Util.execArgv(["sh", "-c", 'mkdir -p -- "$1" && exec xdg-open "$1"', "sh", service.clipFolder])
+    close()
+  }
+  readonly property string source: "github.com/RobertSchleebaum/omarchy-ship-sounds"
+  function openSource() {
+    Util.execArgv(["omarchy-launch-browser", "https://" + source])
+    close()
+  }
+
+  property string version: ""
+  FileView {
+    path: decodeURIComponent(String(Qt.resolvedUrl("manifest.json")).replace(/^file:\/\//, ""))
+    onLoaded: try { root.version = String(JSON.parse(text()).version) } catch (e) {}
+  }
 
   Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
 
@@ -53,27 +72,44 @@ BarWidget {
     owner: root
     open: root.popupOpen
     contentWidth: popup.fittedContentWidth(Style.space(330))
-    contentHeight: popup.fittedContentHeight(column.implicitHeight)
+    contentHeight: popup.fittedContentHeight(root.aboutOpen ? about.implicitHeight : column.implicitHeight)
 
     Column {
       id: column
+      visible: !root.aboutOpen
       width: parent.width
       spacing: Style.space(10)
 
-      Text {
-        textFormat: Text.PlainText
-        text: strings.t("title")
-        color: Commons.Color.popups.text
-        font.family: Style.font.family
-        font.pixelSize: Style.font.subtitle
-        font.bold: true
+      Item {
+        width: parent.width
+        height: aboutLink.implicitHeight
+        Text {
+          anchors.left: parent.left
+          anchors.right: aboutLink.left
+          anchors.verticalCenter: parent.verticalCenter
+          elide: Text.ElideRight
+          textFormat: Text.PlainText
+          text: strings.t("title")
+          color: Commons.Color.popups.text
+          font.family: Style.font.family
+          font.pixelSize: Style.font.subtitle
+          font.bold: true
+        }
+        Button {
+          id: aboutLink
+          anchors.right: parent.right
+          foreground: Commons.Color.popups.text
+          iconText: "\u{F02FD}"
+          text: strings.t("about.title")
+          onClicked: root.aboutOpen = true
+        }
       }
 
       ShipWire {
         width: parent.width
         height: Style.space(190)
         ship: root.ship
-        turning: root.popupOpen
+        turning: root.popupOpen && !root.aboutOpen
         fillColor: Commons.Color.popups.background
         lineColor: root.playing ? Commons.Color.accent : Commons.Color.popups.text
       }
@@ -149,6 +185,15 @@ BarWidget {
         opacity: 0.65
         font.family: Style.font.family
         font.pixelSize: Style.font.caption
+      }
+      Button {
+        width: parent.width
+        leftAlign: true
+        bordered: true
+        foreground: Commons.Color.popups.text
+        iconText: "\u{F0770}"
+        text: strings.t("own.open")
+        onClicked: root.openFolder()
       }
 
       Item {
@@ -260,6 +305,85 @@ BarWidget {
         color: Commons.Color.urgent
         font.family: Style.font.family
         font.pixelSize: Style.font.body
+      }
+    }
+
+    Column {
+      id: about
+      visible: root.aboutOpen
+      width: parent.width
+      spacing: Style.space(12)
+
+      Button {
+        foreground: Commons.Color.popups.text
+        iconText: Commons.I18n.rightToLeft ? "\u{F0054}" : "\u{F004D}"
+        text: strings.t("back")
+        onClicked: root.aboutOpen = false
+      }
+      ShipWire {
+        width: parent.width
+        height: Style.space(190)
+        ship: root.ship
+        turning: root.popupOpen && root.aboutOpen
+        fillColor: Commons.Color.popups.background
+        lineColor: Commons.Color.accent
+      }
+      Text {
+        width: parent.width
+        textFormat: Text.PlainText
+        text: strings.t("title")
+        wrapMode: Text.Wrap
+        color: Commons.Color.popups.text
+        font.family: Style.font.family
+        font.pixelSize: Style.font.subtitle
+        font.bold: true
+      }
+      Text {
+        width: parent.width
+        textFormat: Text.PlainText
+        text: strings.t("about.version").arg(root.version) + " · RobertSchleebaum"
+        wrapMode: Text.Wrap
+        color: Commons.Color.popups.text
+        font.family: Style.font.family
+        font.pixelSize: Style.font.caption
+        opacity: 0.65
+      }
+      Text {
+        width: parent.width
+        textFormat: Text.PlainText
+        text: strings.t("about.text")
+        wrapMode: Text.Wrap
+        color: Commons.Color.popups.text
+        font.family: Style.font.family
+        font.pixelSize: Style.font.body
+      }
+      Text {
+        width: parent.width
+        textFormat: Text.PlainText
+        text: strings.t("about.licence")
+        wrapMode: Text.Wrap
+        color: Commons.Color.popups.text
+        font.family: Style.font.family
+        font.pixelSize: Style.font.body
+      }
+      Button {
+        width: parent.width
+        leftAlign: true
+        bordered: true
+        foreground: Commons.Color.popups.text
+        iconText: "\u{F02A4}"
+        text: "GitHub"
+        onClicked: root.openSource()
+      }
+      Text {
+        width: parent.width
+        textFormat: Text.PlainText
+        text: root.source
+        wrapMode: Text.Wrap
+        color: Commons.Color.popups.text
+        font.family: Style.font.family
+        font.pixelSize: Style.font.caption
+        opacity: 0.65
       }
     }
   }

@@ -20,5 +20,11 @@
   "beat.title": "Ketukan binaural",
   "beat.off": "Mati",
   "beat.hint": "Hanya dengan headphone: tiap telinga mendengar nada yang sedikit berbeda.",
-  "beat.strength": "Kekuatan ketukan"
+  "beat.strength": "Kekuatan ketukan",
+  "own.open": "Buka folder",
+  "about.title": "Tentang",
+  "back": "Kembali",
+  "about.version": "Versi %1",
+  "about.text": "Suara dan kapal antariksa orisinal. Setiap suara dihitung dan setiap kapal digambar untuk plugin ini; tidak ada yang berasal dari film atau serial.",
+  "about.licence": "Lisensi MIT: bebas digunakan, diubah, dan dibagikan. Mohon sebutkan sumbernya."
 }

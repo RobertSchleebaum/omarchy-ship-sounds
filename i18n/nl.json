@@ -20,5 +20,11 @@
   "beat.title": "Binaurale beat",
   "beat.off": "Uit",
   "beat.hint": "Alleen met koptelefoon: elk oor krijgt een iets andere toon.",
-  "beat.strength": "Sterkte van de beat"
+  "beat.strength": "Sterkte van de beat",
+  "own.open": "Map openen",
+  "about.title": "Over",
+  "back": "Terug",
+  "about.version": "Versie %1",
+  "about.text": "Originele ruimteschipgeluiden en schepen. Elk geluid is berekend en elk schip getekend voor deze plug-in; niets komt uit een film of serie.",
+  "about.licence": "MIT-licentie: vrij te gebruiken, aan te passen en te delen. Vermeld graag de bron."
 }

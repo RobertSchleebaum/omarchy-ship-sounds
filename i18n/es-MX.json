@@ -20,5 +20,11 @@
   "beat.title": "Pulso binaural",
   "beat.off": "No",
   "beat.hint": "Solo con audífonos: cada oído recibe un tono un poco distinto.",
-  "beat.strength": "Intensidad del pulso"
+  "beat.strength": "Intensidad del pulso",
+  "own.open": "Abrir carpeta",
+  "about.title": "Acerca de",
+  "back": "Atrás",
+  "about.version": "Versión %1",
+  "about.text": "Sonidos y naves originales. Cada sonido está calculado y cada nave dibujada para este complemento; nada proviene de una película o serie.",
+  "about.licence": "Licencia MIT: puedes usar, modificar y compartir libremente. Por favor, menciona la fuente."
 }

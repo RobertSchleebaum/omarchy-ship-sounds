@@ -20,5 +20,11 @@
   "beat.title": "Binaural vuruş",
   "beat.off": "Yok",
   "beat.hint": "Yalnızca kulaklıkla: her kulak biraz farklı bir ton duyar.",
-  "beat.strength": "Vuruş gücü"
+  "beat.strength": "Vuruş gücü",
+  "own.open": "Klasörü aç",
+  "about.title": "Hakkında",
+  "back": "Geri",
+  "about.version": "Sürüm %1",
+  "about.text": "Özgün uzay gemisi sesleri ve gemiler. Her ses bu eklenti için hesaplandı, her gemi bu eklenti için çizildi; hiçbir şey bir filmden veya diziden alınmadı.",
+  "about.licence": "MIT lisansı: özgürce kullanabilir, değiştirebilir ve paylaşabilirsiniz. Lütfen kaynağı belirtin."
 }

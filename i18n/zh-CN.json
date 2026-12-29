@@ -20,5 +20,11 @@
   "beat.title": "双耳节拍",
   "beat.off": "关",
   "beat.hint": "仅适用于耳机：两只耳朵听到略有不同的音调。",
-  "beat.strength": "节拍强度"
+  "beat.strength": "节拍强度",
+  "own.open": "打开文件夹",
+  "about.title": "关于",
+  "back": "返回",
+  "about.version": "版本 %1",
+  "about.text": "原创飞船与声音。所有声音均由计算生成，所有飞船均为此插件绘制；没有任何内容来自电影或剧集。",
+  "about.licence": "MIT 许可证：可自由使用、修改和分享。请注明来源。"
 }

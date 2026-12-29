@@ -20,5 +20,11 @@
   "beat.title": "Binaurale Beats",
   "beat.off": "Aus",
   "beat.hint": "Nur mit Kopfhörern: Jedes Ohr hört einen leicht anderen Ton.",
-  "beat.strength": "Stärke"
+  "beat.strength": "Stärke",
+  "own.open": "Ordner öffnen",
+  "about.title": "Über",
+  "back": "Zurück",
+  "about.version": "Version %1",
+  "about.text": "Eigene Raumschiff-Klänge und Schiffe. Jeder Klang ist berechnet und jedes Schiff für dieses Plugin gezeichnet; nichts stammt aus einem Film oder einer Serie.",
+  "about.licence": "MIT-Lizenz: frei nutzen, ändern und weitergeben. Bitte die Quelle nennen."
 }

@@ -20,5 +20,11 @@
   "beat.title": "Battement binaural",
   "beat.off": "Non",
   "beat.hint": "Au casque uniquement : chaque oreille reçoit un son légèrement différent.",
-  "beat.strength": "Force du battement"
+  "beat.strength": "Force du battement",
+  "own.open": "Ouvrir le dossier",
+  "about.title": "À propos",
+  "back": "Retour",
+  "about.version": "Version %1",
+  "about.text": "Sons et vaisseaux originaux. Chaque son est calculé et chaque vaisseau dessiné pour cette extension ; rien ne vient d’un film ou d’une série.",
+  "about.licence": "Licence MIT : libre d’utiliser, de modifier et de partager. Merci de citer la source."
 }

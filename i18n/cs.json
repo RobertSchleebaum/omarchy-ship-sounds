@@ -20,5 +20,11 @@
   "beat.title": "Binaurální rytmus",
   "beat.off": "Vyp.",
   "beat.hint": "Jen se sluchátky: každé ucho slyší trochu jiný tón.",
-  "beat.strength": "Síla rytmu"
+  "beat.strength": "Síla rytmu",
+  "own.open": "Otevřít složku",
+  "about.title": "O doplňku",
+  "back": "Zpět",
+  "about.version": "Verze %1",
+  "about.text": "Původní zvuky a vesmírné lodě. Každý zvuk je vypočítaný a každá loď nakreslená pro tento doplněk; nic nepochází z filmu ani seriálu.",
+  "about.licence": "Licence MIT: lze volně používat, upravovat a sdílet. Uveďte prosím zdroj."
 }

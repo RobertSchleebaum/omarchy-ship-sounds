@@ -20,5 +20,11 @@
   "beat.title": "Dudnienie binauralne",
   "beat.off": "Wył.",
   "beat.hint": "Tylko w słuchawkach: każde ucho słyszy nieco inny ton.",
-  "beat.strength": "Siła dudnienia"
+  "beat.strength": "Siła dudnienia",
+  "own.open": "Otwórz folder",
+  "about.title": "O wtyczce",
+  "back": "Wstecz",
+  "about.version": "Wersja %1",
+  "about.text": "Oryginalne dźwięki i statki kosmiczne. Każdy dźwięk jest obliczony, a każdy statek narysowany dla tej wtyczki; nic nie pochodzi z filmu ani serialu.",
+  "about.licence": "Licencja MIT: można swobodnie używać, zmieniać i udostępniać. Prosimy o podanie źródła."
 }

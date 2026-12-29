@@ -20,5 +20,11 @@
   "beat.title": "Bătăi binaurale",
   "beat.off": "Nu",
   "beat.hint": "Doar cu căști: fiecare ureche aude un ton puțin diferit.",
-  "beat.strength": "Intensitatea bătăii"
+  "beat.strength": "Intensitatea bătăii",
+  "own.open": "Deschide dosarul",
+  "about.title": "Despre",
+  "back": "Înapoi",
+  "about.version": "Versiunea %1",
+  "about.text": "Sunete și nave spațiale originale. Fiecare sunet este calculat și fiecare navă desenată pentru acest modul; nimic nu provine dintr-un film sau serial.",
+  "about.licence": "Licență MIT: liber de folosit, modificat și distribuit. Vă rugăm să menționați sursa."
 }

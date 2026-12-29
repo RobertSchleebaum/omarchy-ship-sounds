@@ -20,5 +20,11 @@
   "beat.title": "Binaural beat",
   "beat.off": "Off",
   "beat.hint": "Headphones only: each ear gets a slightly different tone.",
-  "beat.strength": "Beat strength"
+  "beat.strength": "Beat strength",
+  "own.open": "Open folder",
+  "about.title": "About",
+  "back": "Back",
+  "about.version": "Version %1",
+  "about.text": "Original spaceship sounds and ships. Every sound is computed and every ship drawn for this plugin; nothing comes from a film or series.",
+  "about.licence": "MIT licence: free to use, change and share. Please name the source."
 }

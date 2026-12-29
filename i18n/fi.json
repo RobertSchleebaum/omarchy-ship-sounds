@@ -20,5 +20,11 @@
   "beat.title": "Binauraalinen syke",
   "beat.off": "Pois",
   "beat.hint": "Vain kuulokkeilla: kumpikin korva kuulee hieman eri äänen.",
-  "beat.strength": "Sykkeen voimakkuus"
+  "beat.strength": "Sykkeen voimakkuus",
+  "own.open": "Avaa kansio",
+  "about.title": "Tietoja",
+  "back": "Takaisin",
+  "about.version": "Versio %1",
+  "about.text": "Alkuperäisiä avaruusalusten ääniä ja aluksia. Jokainen ääni on laskettu ja jokainen alus piirretty tätä lisäosaa varten; mikään ei ole peräisin elokuvasta tai sarjasta.",
+  "about.licence": "MIT-lisenssi: vapaasti käytettävissä, muokattavissa ja jaettavissa. Mainitsethan lähteen."
 }

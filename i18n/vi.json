@@ -20,5 +20,11 @@
   "beat.title": "Nhịp hai tai",
   "beat.off": "Tắt",
   "beat.hint": "Chỉ dùng với tai nghe: mỗi tai nghe một âm hơi khác nhau.",
-  "beat.strength": "Độ mạnh của nhịp"
+  "beat.strength": "Độ mạnh của nhịp",
+  "own.open": "Mở thư mục",
+  "about.title": "Giới thiệu",
+  "back": "Quay lại",
+  "about.version": "Phiên bản %1",
+  "about.text": "Âm thanh và tàu vũ trụ nguyên bản. Mọi âm thanh đều được tính toán và mọi con tàu đều được vẽ cho tiện ích này; không có gì lấy từ phim hay loạt phim.",
+  "about.licence": "Giấy phép MIT: tự do sử dụng, chỉnh sửa và chia sẻ. Vui lòng ghi nguồn."
 }

@@ -20,5 +20,11 @@
   "beat.title": "Binaural puls",
   "beat.off": "Fra",
   "beat.hint": "Kun med hovedtelefoner: hvert øre får en lidt forskellig tone.",
-  "beat.strength": "Pulsens styrke"
+  "beat.strength": "Pulsens styrke",
+  "own.open": "Åbn mappe",
+  "about.title": "Om",
+  "back": "Tilbage",
+  "about.version": "Version %1",
+  "about.text": "Originale rumskibslyde og skibe. Hver lyd er beregnet, og hvert skib er tegnet til dette plugin; intet kommer fra en film eller serie.",
+  "about.licence": "MIT-licens: må frit bruges, ændres og deles. Angiv venligst kilden."
 }

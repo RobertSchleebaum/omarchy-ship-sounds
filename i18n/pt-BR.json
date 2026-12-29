@@ -20,5 +20,11 @@
   "beat.title": "Batida binaural",
   "beat.off": "Não",
   "beat.hint": "Só com fones: cada ouvido recebe um tom um pouco diferente.",
-  "beat.strength": "Força da batida"
+  "beat.strength": "Força da batida",
+  "own.open": "Abrir pasta",
+  "about.title": "Sobre",
+  "back": "Voltar",
+  "about.version": "Versão %1",
+  "about.text": "Sons e naves originais. Cada som é calculado e cada nave desenhada para este plugin; nada vem de um filme ou série.",
+  "about.licence": "Licença MIT: livre para usar, modificar e compartilhar. Por favor, cite a fonte."
 }
