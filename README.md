@@ -20,7 +20,7 @@ All sounds, names and hulls are original. The sounds are computed by `tools/make
 - Your own audio files as extra ships
 - Optional binaural beat (3, 6, 10 or 16 Hz) with its own strength, for headphones
 - Follows your Omarchy theme and language
-- 27 languages: Arabic, Chinese (simplified), Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Persian, Polish, Portuguese (Brazil), Romanian, Russian, Spanish (Mexico), Swedish, Turkish, Ukrainian, Vietnamese. No native speakers have checked them yet, so corrections are welcome.
+- 37 languages: Arabic, Bengali, Chinese (simplified and traditional), Czech, Danish, Dutch, English, Filipino, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Persian, Polish, Portuguese (Brazil), Romanian, Russian, Sinhala, Spanish (Mexico), Swedish, Tamil, Thai, Turkish, Ukrainian, Urdu, Uzbek, Vietnamese. No native speakers have checked them yet, so corrections are welcome.
 
 ## Install
 

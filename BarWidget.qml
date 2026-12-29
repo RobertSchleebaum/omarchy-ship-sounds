@@ -179,7 +179,7 @@ BarWidget {
         visible: root.clips.length === 0
         width: parent.width
         textFormat: Text.PlainText
-        text: strings.t("own.hint").arg("~/.local/share/raumschiff")
+        text: strings.t("own.hint").arg("\u2066~/.local/share/raumschiff\u2069")   // kept left-to-right inside any language
         wrapMode: Text.Wrap
         color: Commons.Color.popups.text
         opacity: 0.65
