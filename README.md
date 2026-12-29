@@ -64,6 +64,10 @@ omarchy-shell ship-sounds status
 python3 tools/make_ships.py OUTPUT_DIR
 ```
 
-## Licence
+## Licence and credit
 
-[MIT](LICENSE), for the code, sounds and pictures alike.
+[MIT](LICENSE), for the code, sounds and pictures alike. You may use, change and share them, as long as the copyright and licence notice stays with every copy.
+
+If you use the sounds, ships or code in your own work, please also name the source where people can see it:
+
+> Ship Sounds by RobertSchleebaum, https://github.com/RobertSchleebaum/omarchy-ship-sounds (MIT)
