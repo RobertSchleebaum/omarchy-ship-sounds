@@ -60,6 +60,7 @@ Item {
   Process {
     id: player
     command: ["setpriv", "--pdeathsig", "TERM", "--", "mpv", "--no-config", "--load-scripts=no", "--ytdl=no",
+      "--access-references=no", "--demuxer-lavf-o=protocol_whitelist=file",
       "--no-terminal", "--no-video", "--idle=no", "--loop-file=inf", "--gapless-audio=yes", "--volume=0",
       "--audio-client-name=" + root.label, "--input-ipc-server=" + root.socketPath, "--", root.loaded]
     onExited: {

@@ -59,23 +59,20 @@ def freighter(rng):
 
 
 def cruiser(rng):
-    """Bright explorer: warm steady engine, now and then a soft console note."""
+    """Bright explorer: warm steady engine and a quiet bridge."""
     engine = sum(a * tone(h, p) for h, a, p in
                  [(82, .5, 0), (123, .32, 1), (164.4, .16, 2), (246, .04, .4)]) * slow(1 / 15, .88, 1)
     bed = noise(rng, 55, 190, -1.0)
     def room():
         return noise(rng, 90, 320, -1.2)
-    notes = np.zeros((2, N))
+    # Console notes used to sound here. The same random numbers are still drawn,
+    # so the rest stays exactly the sound people know.
     at = 6.0
     while at < SECONDS - 3:
-        pan, hz = rng.uniform(.3, .7), rng.choice((329.6, 392.0, 440.0, 493.9))
-        t = np.arange(int(1.6 * SR)) / SR
-        note = np.sin(2 * np.pi * hz * t) * np.minimum(1, t / .08) * np.exp(-t * 3.2) * np.minimum(1, (1.6 - t) / .3)
-        place(notes[0], note * (1 - pan), at)
-        place(notes[1], note * pan, at)
+        rng.uniform(.3, .7), rng.choice(4)
         at += rng.uniform(9, 15)
     mid = .4 * engine + .26 * bed
-    return stereo(mid, .06 * room() + .05 * notes[0], .06 * room() + .05 * notes[1])
+    return stereo(mid, .06 * room(), .06 * room())
 
 
 def runner(rng):
@@ -122,6 +119,53 @@ def hive(rng):
     return stereo(mid, .07 * halls() + .035 * relays[0], .07 * halls() + .035 * relays[1])
 
 
+def moonshell(rng):
+    """Riveted iron shell: a slow brass hum and soft wind outside."""
+    brass = sum(a * tone(h, p) * slow(r, .75, 1, p) for h, a, r, p in
+                [(65, .34, 1 / 20, 0), (97.5, .46, 1 / 15, .9), (130, .4, 1 / 12, 2), (130.15, .2, 1 / 20, 3.1),
+                 (195, .2, 1 / 10, 1.4), (260, .07, 1 / 15, 4)])
+    iron = noise(rng, 55, 180, -.9)
+    def wind():
+        return noise(rng, 150, 520, -.9) * (.55 * slow(1 / 20, .3, 1, rng.uniform(0, 6)) + .45 * slow(1 / 12, .3, 1, rng.uniform(0, 6)))
+    mid = .4 * brass + .2 * iron
+    return stereo(mid, .085 * wind(), .085 * wind())
+
+
+def ring(rng):
+    """Slow ship with a turning ring: airy hum that swells and drifts round."""
+    hum = sum(a * tone(h, p) for h, a, p in [(70, .4, 0), (105, .46, 1), (105.1, .22, 2.5), (140, .26, .6), (210, .1, 2)])
+    turn = 1 / 15                       # one turn of the ring in 15 s
+    air = noise(rng, 90, 380, -1.0)
+    def side(phase):
+        return .1 * noise(rng, 100, 340, -1.0) + .13 * air * slow(turn, .1, 1, phase) + .1 * tone(157.5, 1) * slow(turn, 0, 1, phase)
+    mid = .3 * hum * slow(turn, .8, 1) + .12 * noise(rng, 55, 160, -.9)
+    return stereo(mid, side(0), side(np.pi))
+
+
+def tug(rng):
+    """Worn salvage tug: a warm engine that never runs quite evenly."""
+    engine = sum(a * tone(h, p) for h, a, p in
+                 [(54, .4, 0), (81, .42, 1.1), (108, .46, .4), (108.3, .24, 2), (162, .24, 1.6), (216, .09, .2)])
+    lope = 1 + .09 * tone(.8) + .06 * tone(1.25, 1) + .05 * tone(.35, 2)
+    rumble = noise(rng, 50, 230, -.7) * (1 + .1 * tone(.8, .5)) * slow(1 / 20, .85, 1)
+    def plates():
+        return noise(rng, 170, 700, -1.0) * slow(1 / 12, .5, 1, rng.uniform(0, 6))
+    mid = .38 * engine * lope + .36 * rumble
+    return stereo(mid, .07 * plates(), .07 * plates())
+
+
+def iss(rng):
+    """Space station cabin, imagined: many fans, moving air, a pump far off."""
+    fans = sum(a * tone(h, p) * slow(r, .8, 1, p) for h, a, r, p in
+               [(80, .4, 1 / 20, 0), (120, .5, 1 / 15, 1), (120.2, .3, 1 / 12, 2.4), (160, .24, 1 / 20, .7),
+                (240, .12, 1 / 15, 3), (360, .03, 1 / 12, 1.9)])
+    def air():
+        return noise(rng, 90, 430, -.8) * slow(1 / 30, .85, 1)
+    pump = tone(100, .4) * slow(1 / 10, 0, 1) ** 2
+    mid = .27 * fans + .24 * air() + .05 * pump
+    return stereo(mid, .1 * air(), .1 * air())
+
+
 BEATS = (3, 6, 10, 16)
 
 
@@ -149,7 +193,9 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     for seed, (name, build, level) in enumerate((("freighter", freighter, -21), ("cruiser", cruiser, -21),
                                                  ("runner", runner, -21), ("surveyor", surveyor, -27),
-                                                 ("hive", hive, -21)), 11):
+                                                 ("hive", hive, -21), ("moonshell", moonshell, -22),
+                                                 ("ring", ring, -22), ("tug", tug, -21),
+                                                 ("iss", iss, -26)), 11):
         x = build(np.random.default_rng(seed))
         x -= x.mean(axis=0)
         x *= 10 ** (level / 20) / np.sqrt(np.mean(x ** 2))

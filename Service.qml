@@ -9,7 +9,10 @@ Item {
   id: root
   property var shell: null
 
-  readonly property var ships: ["freighter", "cruiser", "runner", "surveyor", "hive"]
+  readonly property var originals: ["freighter", "cruiser", "runner", "surveyor", "hive", "moonshell", "ring", "tug"]
+  // Real vehicles with real recordings (the station: computed); tools/make_nasa.py and SOUNDS.md tell where from.
+  readonly property var nasa: ["iss", "shuttle", "sls", "perseverance", "voyager", "cassini", "juno", "vanallen", "kepler", "sofia"]
+  readonly property var ships: originals.concat(nasa)
   property var clips: []          // file names in clipFolder; untrusted text
   property string ship: "freighter" // one of ships, or "file:" and a name from clips
   property int level: 60          // 0-100, mpv's own volume; the system volume is untouched
@@ -124,6 +127,7 @@ Item {
   Process {
     id: player
     command: ["setpriv", "--pdeathsig", "TERM", "--", "mpv", "--no-config", "--load-scripts=no", "--ytdl=no",
+      "--access-references=no", "--demuxer-lavf-o=protocol_whitelist=file",
       "--no-terminal", "--no-video", "--idle=no", "--loop-file=inf", "--gapless-audio=yes", "--volume=0",
       "--audio-client-name=Ship Sounds", "--input-ipc-server=" + root.socketPath, "--", root.loadedPath]
     onExited: {
