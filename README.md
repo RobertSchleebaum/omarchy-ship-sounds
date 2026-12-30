@@ -102,8 +102,10 @@ python3 tools/make_ships.py OUTPUT_DIR
 
 ## Licence and credit
 
-[MIT](LICENSE), for the code, the pictures and the computed sounds. The nine NASA vehicle sounds are not covered by it: see [SOUNDS.md](SOUNDS.md) for their terms and credits. You may use, change and share them, as long as the copyright and licence notice stays with every copy.
+[MIT](LICENSE), for the code, the pictures and the computed sounds: you may use, change and share these. MIT asks only that its licence text stays with copies of them.
 
-If you use the sounds, ships or code in your own work, please also name the source where people can see it:
+The nine NASA vehicle sounds are not covered by MIT and keep their own terms, which include crediting NASA and the University of Iowa: see [SOUNDS.md](SOUNDS.md).
+
+A visible mention of this project is welcome, but not required:
 
 > Ship Sounds by RobertSchleebaum, https://github.com/RobertSchleebaum/omarchy-ship-sounds (MIT)

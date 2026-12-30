@@ -20,12 +20,14 @@ cover these nine files.
 | `perseverance` | [Perseverance Mars Rover Driving, Sol 16](https://www.nasa.gov/sounds-from-beyond/) | NASA/JPL-Caltech |
 | `juno` | [Juno's Ganymede Flyby](https://www.nasa.gov/sounds-from-beyond/) | NASA/JPL-Caltech/SwRI/Univ. of Iowa |
 | `voyager` | [Jupiter bow shock crossing](https://space-audio.org/sounds/) | NASA and The University of Iowa |
-| `cassini` | [Saturn's radio emissions](https://space-audio.org/cassini/SKR1/) | NASA and The University of Iowa |
+| `cassini` | [Saturn's radio emissions](https://space-audio.org/cassini/SKR1/) | NASA and The University of Iowa (CC BY 3.0) |
 | `vanallen` | [Chorus radio waves](https://www.nasa.gov/historical-sounds/) | NASA; EMFISIS team, The University of Iowa |
 
 - Original space audio recordings provided courtesy of NASA and The University
   of Iowa, https://space-audio.org/. The university offers its recordings under
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); they were changed
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the page of the
+  Cassini recording names
+  [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). They were changed
   as described above.
 - NASA material is generally not subject to copyright in the United States; see
   [NASA's guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).

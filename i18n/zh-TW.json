@@ -31,7 +31,7 @@
   "nasa.recorded": "真實錄音，經柔化處理",
   "nasa.radio": "真實的無線電波，轉換為聲音",
   "nasa.star": "恆星的光，轉換為聲音",
-  "about.nasa": "NASA 太空載具是例外：它們使用 NASA 和 University of Iowa 的真實錄音（CC BY 4.0），並為本外掛程式作了編輯。NASA 並未為本外掛程式背書。ISS：計算產生的艙內嗡鳴，並非錄音。",
+  "about.nasa": "NASA 太空載具是例外：它們使用 NASA 和 University of Iowa 的真實錄音（CC BY），並為本外掛程式作了編輯。NASA 並未為本外掛程式背書。ISS：計算產生的艙內嗡鳴，並非錄音。",
   "ship.title": "原創飛船",
   "ship.moonshell": "登月砲彈",
   "ship.moonshell.about": "鉚接鐵殼、黃銅嗡鳴、輕柔的風",
